@@ -1,16 +1,14 @@
-## Hi there 👋
+![Tangtingtung](images/banner.svg)
 
-<!--
-**tangtingtung232/tangtingtung232** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Halo
 
-Here are some ideas to get you started:
+Saya lagi mempelajari hal-hal yang berhubungan dengan Python, analisis data, machine learning, dan AI. Di sela-selanya saya juga belajar SQL, Excel, cloud, dan cybersecurity dasar. Repository di sini isinya catatan dan hasil latihan saya selama belajar.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hasil latihan saya
+
+| Repository | Isinya |
+|---|---|
+| [Belajar-python-dengan-bimbingan-muse.ai](https://github.com/tangtingtung232/Belajar-python-dengan-bimbingan-muse.ai) | Latihan Python dengan bimbingan |
+| [thelook-ecommerce-analysis](https://github.com/tangtingtung232/thelook-ecommerce-analysis) | Latihan SQL di BigQuery |
+| [proyek-machine-learning-pemula](https://github.com/tangtingtung232/proyek-machine-learning-pemula) | Tugas akhir kelas Dicoding |
+| [to-do-list-app](https://github.com/tangtingtung232/to-do-list-app) | Hasil belajar membuat aplikasi web |
