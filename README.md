@@ -12,3 +12,8 @@ Saya lagi mempelajari hal-hal yang berhubungan dengan Python, analisis data, mac
 | [thelook-ecommerce-analysis](https://github.com/tangtingtung232/thelook-ecommerce-analysis) | Latihan SQL di BigQuery |
 | [proyek-machine-learning-pemula](https://github.com/tangtingtung232/proyek-machine-learning-pemula) | Tugas akhir kelas Dicoding |
 | [to-do-list-app](https://github.com/tangtingtung232/to-do-list-app) | Hasil belajar membuat aplikasi web |
+
+## Sertifikat
+
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/3666a883-97f7-418c-8303-8b4180d30d55)
+[![AWS Certified AI Practitioner](https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/e5e6cb93-4d6a-4960-9766-1a5fc121a456)
