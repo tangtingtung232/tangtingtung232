@@ -2,7 +2,7 @@
 
 ## Halo
 
-Saya lagi mempelajari hal-hal yang berhubungan dengan Python, analisis data, machine learning, dan AI. Di sela-selanya saya juga belajar SQL, Excel, cloud, dan cybersecurity dasar. Repository di sini isinya catatan dan hasil latihan saya selama belajar.
+Saya sedang mempelajari hal-hal yang berhubungan dengan Python, analisis data, machine learning, dan AI. Di sela-selanya saya juga belajar SQL, Excel, cloud, dan cybersecurity dasar. Repository di sini isinya catatan dan hasil latihan saya selama belajar.
 
 ## Hasil latihan saya
 
