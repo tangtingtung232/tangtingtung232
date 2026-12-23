@@ -19,10 +19,8 @@ Saya sedang mempelajari hal-hal yang berhubungan dengan Python, analisis data, m
 [![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/3666a883-97f7-418c-8303-8b4180d30d55)
 [![AWS Certified AI Practitioner](https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/e5e6cb93-4d6a-4960-9766-1a5fc121a456)
 
-| Sertifikat | Dari |
-|---|---|
-| [Belajar Machine Learning untuk Pemula](https://www.dicoding.com/certificates/MEPJM21YJP3V) | Dicoding |
-| [Database - SQL Track](https://academy.dqlab.id/Certificate_check/result/DQLABSQLFNEOQLWKI) | DQLab |
-| [Memulai Pemrograman dengan Python](https://www.dicoding.com/certificates/EYX4OG86JXDL) | Dicoding |
-| [Belajar Dasar Cloud dan Gen AI di AWS](https://www.dicoding.com/certificates/1RXYD2VY3XVM) | Dicoding |
-| [Spec-Driven Development dengan Kiro](https://www.dicoding.com/certificates/QLZ9NV3Y9Z5D) | Dicoding |
+[![Belajar Machine Learning untuk Pemula](https://img.shields.io/badge/Dicoding-Belajar%20Machine%20Learning%20untuk%20Pemula-2D3E50?style=for-the-badge)](https://www.dicoding.com/certificates/MEPJM21YJP3V)
+[![Database SQL Track](https://img.shields.io/badge/DQLab-Database%20SQL%20Track-1E6F5C?style=for-the-badge)](https://academy.dqlab.id/Certificate_check/result/DQLABSQLFNEOQLWKI)
+[![Memulai Pemrograman dengan Python](https://img.shields.io/badge/Dicoding-Memulai%20Pemrograman%20dengan%20Python-2D3E50?style=for-the-badge)](https://www.dicoding.com/certificates/EYX4OG86JXDL)
+[![Belajar Dasar Cloud dan Gen AI di AWS](https://img.shields.io/badge/Dicoding-Belajar%20Dasar%20Cloud%20dan%20Gen%20AI%20di%20AWS-2D3E50?style=for-the-badge)](https://www.dicoding.com/certificates/1RXYD2VY3XVM)
+[![Spec-Driven Development dengan Kiro](https://img.shields.io/badge/Dicoding-Spec--Driven%20Development%20dengan%20Kiro-2D3E50?style=for-the-badge)](https://www.dicoding.com/certificates/QLZ9NV3Y9Z5D)
