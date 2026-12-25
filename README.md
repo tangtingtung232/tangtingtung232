@@ -8,8 +8,8 @@ Saya sedang mempelajari hal-hal yang berhubungan dengan Python, analisis data, m
 
 | Repository | Isinya |
 |---|---|
-| [budgetmate](https://github.com/tangtingtung232/budgetmate) | Aplikasi Android pertama saya, pencatat pengeluaran rumah tangga |
-| [readmate](https://github.com/tangtingtung232/readmate) | Aplikasi Android kedua saya, rak buku pribadi offline untuk file bacaan |
+| [budgetmate](https://github.com/tangtingtung232/budgetmate) | Pencatat pengeluaran rumah tangga |
+| [readmate](https://github.com/tangtingtung232/readmate) | Rak buku pribadi offline untuk file bacaan |
 | [Belajar-python-dengan-bimbingan-muse.ai](https://github.com/tangtingtung232/Belajar-python-dengan-bimbingan-muse.ai) | Latihan Python |
 | [thelook-ecommerce-analysis](https://github.com/tangtingtung232/thelook-ecommerce-analysis) | Latihan SQL di BigQuery |
 | [proyek-machine-learning-pemula](https://github.com/tangtingtung232/proyek-machine-learning-pemula) | Tugas akhir kelas Dicoding |
