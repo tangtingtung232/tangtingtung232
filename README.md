@@ -1,3 +1,5 @@
+[English](README.en.md) | Bahasa Indonesia
+
 ![Tangtingtung](images/banner.svg)
 
 ## Halo
